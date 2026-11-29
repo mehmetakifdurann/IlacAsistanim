@@ -37,7 +37,6 @@ A mobile medication management application for patients and caregivers, built wi
 | Redis | Caching & job queue store |
 | BullMQ | Background job/reminder queue |
 | FCM / APNs | Push notification delivery |
-| Stripe | Payment processing |
 | OAuth 2.0 | Authentication provider |
 
 ---
@@ -50,7 +49,7 @@ The application follows a client-server architecture:
 - Medication reminders are scheduled as background jobs via **BullMQ**, backed by **Redis**.
 - Push notifications are dispatched through **FCM** (Android) and **APNs** (iOS).
 - User and medication data are persisted in **PostgreSQL**.
-- Payments and subscriptions are handled through the **Stripe** API.
+
 
 ---
 
