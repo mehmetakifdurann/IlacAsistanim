@@ -16,7 +16,6 @@ A mobile medication management application for patients and caregivers, built wi
 -  **Medication Reminders** — Push notifications via Firebase Cloud Messaging (FCM) and Apple Push Notification Service (APNs)
 -  **Medication Scheduling** — Add, edit, and track daily/weekly medication plans
 -  **Background Job Queue** — Reliable reminder delivery powered by BullMQ and Redis
--  **Subscription / Payment** — Premium features via Stripe integration
 -  **OAuth Authentication** — Secure login flow with token-based session management
 -  **Adherence Tracking** — Monitor medication intake history
 
